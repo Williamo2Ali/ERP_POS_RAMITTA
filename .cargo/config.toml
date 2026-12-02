@@ -1,0 +1,5 @@
+# Limit rustc parallelism: this machine has little free RAM, and parallel
+# builds crash rustc with STATUS_STACK_BUFFER_OVERRUN (0xc0000409).
+# This applies to `cargo`, `npm run win`, and `npm run tauri dev`.
+[build]
+jobs = 1
